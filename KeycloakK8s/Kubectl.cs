@@ -53,7 +53,7 @@ namespace KeycloakK8s
         public async Task<CmdOperationResult> ApplyAsync()
         {
             if (kustomizeExtracted)
-                return await Cmd.RunCommandAsync("kustomize/apply.bat");
+                return await Cmd.RunCommandAsync(@"kustomize\apply.bat");
             else
                 throw new Exception("Cannot apply without kustomize extracted");
         }
@@ -61,7 +61,7 @@ namespace KeycloakK8s
         public async Task<CmdOperationResult> DeleteAsync()
         {
             if (kustomizeExtracted)
-                return await Cmd.RunCommandAsync("kustomize/delete.bat");
+                return await Cmd.RunCommandAsync(@"kustomize\delete.bat");
             else
                 throw new Exception("Cannot delete without kustomize extracted");
         }
