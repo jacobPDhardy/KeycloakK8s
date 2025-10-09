@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "KeycloakK8s", "KeycloakK8s\KeycloakK8s.csproj", "{DD89B020-785C-465D-896F-7B9F2722DF56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Demo", "Demo\Demo.csproj", "{88820EE8-CD3E-49BC-8AC4-3EBCD31D5B7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DD89B020-785C-465D-896F-7B9F2722DF56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DD89B020-785C-465D-896F-7B9F2722DF56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DD89B020-785C-465D-896F-7B9F2722DF56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DD89B020-785C-465D-896F-7B9F2722DF56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{88820EE8-CD3E-49BC-8AC4-3EBCD31D5B7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{88820EE8-CD3E-49BC-8AC4-3EBCD31D5B7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{88820EE8-CD3E-49BC-8AC4-3EBCD31D5B7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{88820EE8-CD3E-49BC-8AC4-3EBCD31D5B7C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9972FD99-C7A9-416E-852F-9AAB1C492DED}
+	EndGlobalSection
+EndGlobal

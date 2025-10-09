@@ -1,0 +1,32 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: keycloak-pg
+  labels:
+    app: keycloak-pg
+spec:
+  minReadySeconds: 60
+  replicas: 1
+  selector:
+    matchLabels:
+      app: keycloak-pg
+  strategy:
+    type: Recreate
+  template:
+    metadata:
+      labels:
+        app: keycloak-pg
+    spec:
+      containers:
+      - name: keycloak-pg
+        image: docker.io/library/postgres:17.5
+        imagePullPolicy: IfNotPresent
+        ports:
+        - name: tcp
+          containerPort: 5432
+        envFrom:
+        - configMapRef:
+            name: keycloak-pg-env
+        - secretRef:
+            name: keycloak-pg-secrets
+      terminationGracePeriodSeconds: 180

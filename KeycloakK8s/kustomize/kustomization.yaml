@@ -1,0 +1,12 @@
+namespace: auth
+
+resources:
+- namespace.yaml
+- keycloak-pg
+- keycloak
+- keycloak-ingress
+
+generatorOptions:
+  disableNameSuffixHash: true
+
+

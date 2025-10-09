@@ -1,0 +1,6 @@
+resources:
+  - ingress.yaml
+  - secret.yaml
+
+generatorOptions:
+  disableNameSuffixHash: true
